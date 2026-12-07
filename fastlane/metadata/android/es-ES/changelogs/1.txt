@@ -1,0 +1,1 @@
+Primera versión: tres modos (Clásico, Sin paredes y Contrarreloj), control táctil por deslizamiento, frutas y estrella dorada, récords por modo, sonidos y vibración.

@@ -1,0 +1,1 @@
+First release: three modes (Classic, No walls and Time attack), swipe controls, fruit and golden star, per-mode high scores, sound and vibration.

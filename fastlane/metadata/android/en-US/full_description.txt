@@ -1,0 +1,31 @@
+Welcome to Serpiente Tropical! The classic snake game with a fresh twist: a friendly snake slides across a tropical island, eats fruit and keeps growing. How far will you get?
+
+HOW TO PLAY
+• Swipe anywhere on the screen to turn. No buttons or joysticks covering the board.
+• Eat apples, oranges and pineapples: each fruit gives 10 points and makes the snake longer.
+• Every 5 fruits a golden star appears, worth 50 points, but it vanishes quickly: hurry!
+• The longer you grow, the faster you move.
+• The game ends if the snake bites itself or, in the modes with walls, hits an edge.
+
+THREE GAME MODES
+• Classic: walls are deadly.
+• No walls: leave on one side and reappear on the other. Just watch your own tail.
+• Time attack: 60 seconds to score as many points as you can.
+
+WHAT YOU WILL LIKE
+• Animated tropical background with sun, clouds and gentle waves.
+• A snake with personality: eyes, cheeks, tongue and a spotted body.
+• Particle effects, sounds and vibration that you can turn off whenever you like.
+• Your best score is saved separately for each mode.
+• The game pauses by itself if you switch apps or get a call.
+
+CALM AND SIMPLE
+• Short sessions, ideal for a break.
+• Works offline.
+• No ads and no in-app purchases.
+• No sign-up or accounts: open and play.
+
+PRIVACY
+Serpiente Tropical does not collect or share any personal data. Your high scores and settings are stored only on your device.
+
+Serpiente Tropical is an independent open source project (Apache-2.0) in its early versions. If you have ideas or find a bug, open an issue on the GitHub repository.

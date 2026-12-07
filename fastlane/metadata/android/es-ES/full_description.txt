@@ -1,0 +1,31 @@
+¡Bienvenido a Serpiente Tropical! El clásico juego de la serpiente con un aire fresco: una serpiente simpática se desliza por una isla tropical, come frutas y no deja de crecer. ¿Hasta dónde llegarás?
+
+CÓMO SE JUEGA
+• Desliza el dedo en cualquier punto de la pantalla para girar. Sin botones ni joysticks que tapen el tablero.
+• Come manzanas, naranjas y piñas: cada fruta suma 10 puntos y alarga a la serpiente.
+• Cada 5 frutas aparece una estrella dorada que vale 50 puntos, pero desaparece enseguida: ¡corre a por ella!
+• Cuanto más creces, más rápido te mueves.
+• La partida termina si la serpiente se muerde a sí misma o, en los modos con paredes, si choca con un borde.
+
+TRES MODOS DE JUEGO
+• Clásico: las paredes son mortales.
+• Sin paredes: sales por un lado y apareces por el contrario. Solo tienes que cuidarte de tu propia cola.
+• Contrarreloj: 60 segundos para conseguir todos los puntos que puedas.
+
+LO QUE TE VA A GUSTAR
+• Fondo tropical animado con sol, nubes y olas suaves.
+• Una serpiente con personalidad: ojos, mejillas, lengua y un cuerpo con manchas.
+• Efectos de partículas, sonidos y vibración, que puedes desactivar cuando quieras.
+• Tu mejor puntuación se guarda por separado en cada modo.
+• El juego se pausa solo si cambias de aplicación o recibes una llamada.
+
+TRANQUILO Y SIN COMPLICACIONES
+• Partidas cortas, ideales para un rato de descanso.
+• Funciona sin conexión a internet.
+• Sin anuncios y sin compras dentro de la app.
+• Sin registro ni cuentas: abres y juegas.
+
+PRIVACIDAD
+Serpiente Tropical no recoge ni comparte ningún dato personal. Tus récords y ajustes se guardan solo en tu dispositivo.
+
+Serpiente Tropical es un proyecto independiente y está en sus primeras versiones. Si tienes ideas o encuentras algún fallo, abre una incidencia en el repositorio de GitHub: ¡cada sugerencia ayuda a que la isla crezca!

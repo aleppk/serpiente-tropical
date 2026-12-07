@@ -1,0 +1,18 @@
+Serpiente Tropical
+Copyright 2026 Amador Luengo
+
+Este producto se distribuye bajo la Licencia Apache, versión 2.0 (ver LICENSE).
+
+Componentes de terceros incluidos:
+
+- Fuente Fredoka (fonts/Fredoka.ttf).
+  Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One).
+  Licencia SIL Open Font License 1.1: ver fonts/OFL.txt.
+
+- Godot Engine 4.7.2 (motor del juego; va dentro del paquete exportado).
+  Copyright (c) 2014-presente Godot Engine contributors.
+  Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+  Licencia MIT: https://godotengine.org/license
+
+El resto del juego (código GDScript, ilustraciones dibujadas por código, sonidos
+sintetizados e iconos) es obra original de Amador Luengo.

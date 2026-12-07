@@ -1,0 +1,41 @@
+# ── Serpiente Tropical · .gitignore ──────────────────────────────────────────────
+# Regla de oro: NUNCA subir claves de firma, contraseñas ni binarios.
+
+# Claves y secretos
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+local.properties
+clave/
+*_CLAVE_PUBLICACION/
+export_credentials.cfg
+
+# Godot: caché del editor y plantilla de compilación Android (se regeneran)
+.godot/
+/android/
+*.import.tmp
+
+# Binarios y salidas de compilación
+build/
+*.apk
+*.aab
+*.idsig
+*.apks
+*.zip
+*.exe
+
+# Copias y restos locales
+*.bak
+*.bak_*
+/eliminar/
+
+# Sistema
+desktop.ini
+Thumbs.db
+.DS_Store
+# Capturas de desarrollo (se generan con tests/capture.gd)
+/screens/
